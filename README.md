@@ -74,7 +74,10 @@ all labelled in the world, pinned on the minimap, and named on the full map
 - `game/src/input.js`, `game/src/audio.js`, `game/src/random.js` — keys, WebAudio, seeded RNG
 
 Screenshot states are deterministic: `?shot=world|map|vehicle|task` (see
-`shots.json`).
+`shots.json`) — `world` opens in the market with the first quest routed,
+`map` opens the full labelled map, `vehicle` puts Wren on the horse cart
+by the windmill, and `task` drops into the ember-crystal hunt at the
+Sunken Ruins with two of six crystals already gathered.
 
 ## Hand-in
 
